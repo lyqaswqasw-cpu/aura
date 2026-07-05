@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "A premium next-generation social media application built with Jetpack Compose and Firebase, featuring executive dark obsidian theme and Gemini assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

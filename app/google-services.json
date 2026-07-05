@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "114558387616",
+    "project_id": "bbbb-a5927",
+    "storage_bucket": "bbbb-a5927.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114558387616:android:dd647ee24143fef64810c5",
+        "android_client_info": {
+          "package_name": "com.jgfgh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3V1gFi1M_jYyD8CRHm4PdpjJRwBBUSME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
